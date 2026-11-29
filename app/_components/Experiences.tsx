@@ -58,7 +58,10 @@ const Experiences = () => {
 
                 <div className="grid gap-14">
                     {MY_EXPERIENCE.map((item) => (
-                        <div key={item.title} className="experience-item">
+                        <div
+                            key={`${item.company}-${item.duration}`}
+                            className="experience-item"
+                        >
                             <p className="text-xl text-muted-foreground">
                                 {item.company}
                             </p>
@@ -68,6 +71,23 @@ const Experiences = () => {
                             <p className="text-lg text-muted-foreground">
                                 {item.duration}
                             </p>
+                            {item.description && (
+                                <p className="mt-4 text-base text-muted-foreground max-w-3xl leading-relaxed">
+                                    {item.description}
+                                </p>
+                            )}
+                            {item.techStack && item.techStack.length > 0 && (
+                                <div className="mt-3 flex flex-wrap gap-2">
+                                    {item.techStack.map((tech) => (
+                                        <span
+                                            key={tech}
+                                            className="text-xs px-2.5 py-1 rounded bg-background-light text-muted-foreground border border-border"
+                                        >
+                                            {tech}
+                                        </span>
+                                    ))}
+                                </div>
+                            )}
                         </div>
                     ))}
                 </div>

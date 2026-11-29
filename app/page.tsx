@@ -7,6 +7,9 @@ import Skills from './_components/Skills';
 const Experiences = dynamic(() => import('./_components/Experiences'), {
     loading: () => null,
 });
+const Certifications = dynamic(() => import('./_components/Certifications'), {
+    loading: () => null,
+});
 const ProjectList = dynamic(() => import('./_components/ProjectList'), {
     loading: () => null,
 });
@@ -18,6 +21,7 @@ export default function Home() {
             <AboutMe />
             <Skills />
             <Experiences />
+            <Certifications />
             <ProjectList />
         </div>
     );

@@ -1,4 +1,4 @@
-import { IProject } from '@/types';
+import { ICertification, IExperience, IProject } from '@/types';
 
 export const GENERAL_INFO = {
     email: 'mohammedsuhail100506@gmail.com',
@@ -186,11 +186,11 @@ export const PROJECTS: IProject[] = [
   </ul>
 `,
         role: `
-  <strong>Full-Stack Systems & Mobile Developer</strong><br/>
-  Designed and developed the prediction backend and cross-platform mobile app:<br/>
+  <strong>Full Stack Developer Intern (C-DOT)</strong><br/>
+  Designed and developed the prediction backend and cross-platform dashboard/mobile client:<br/>
   <ul>
     <li>⚙️ Built the Flask backend engine to calculate local visibility passes and orbital stats.</li>
-    <li>📱 Developed the React Native client with Expo, implementing custom detail sheet animations and route navigation.</li>
+    <li>📱 Developed the React/React Native client, implementing custom detail sheet animations and route navigation.</li>
     <li>📊 Structured TLE parsing models to query current position parameters for satellite tracking.</li>
   </ul>
 `,
@@ -279,10 +279,10 @@ export const PROJECTS: IProject[] = [
   </ul>
 `,
         role: `
-  <strong>Lead Full-Stack AI Developer</strong><br/>
-  Designed and implemented the core application architecture:<br/>
+  <strong>Full Stack Developer Intern (C-DOT)</strong><br/>
+  Designed and implemented the offline AI translation application architecture:<br/>
   <ul>
-    <li>⚙️ Developed the Flask REST backend wrapping the IndicTrans2 AI models.</li>
+    <li>⚙️ Developed the Flask REST backend wrapping Hugging Face / IndicTrans2 AI models for offline translation.</li>
     <li>💻 Designed the React client interface for responsive text inputs and language selection.</li>
     <li>📈 Integrated optimization techniques for fast backend text processing and translation.</li>
   </ul>
@@ -291,6 +291,7 @@ export const PROJECTS: IProject[] = [
             'React',
             'Flask',
             'Python',
+            'Hugging Face',
             'IndicTrans2',
             'REST API',
         ],
@@ -303,6 +304,123 @@ export const PROJECTS: IProject[] = [
             '/projects/images/translator4.png',
             '/projects/images/translator5.png',
         ],
+    },
+    {
+        title: 'Billing Management System',
+        slug: 'billing-management-system',
+        liveUrl: 'https://github.com/suhail100506',
+        year: 2026,
+        description: `
+  <strong>Problem:</strong> Businesses need an accurate, streamlined way to generate invoices, track payment statuses, and monitor billing operations without manual spreadsheet errors.<br/><br/>
+
+  <strong>Solution:</strong> Built a full-stack Billing Management System during my internship at Techno Vanam, supporting automated invoice generation, payment tracking, line-item management, and revenue analytics.<br/><br/>
+
+  <strong>Key Features:</strong><br/>
+  <ul>
+    <li>🧾 <strong>Invoice Generation:</strong> Create, customize, and manage itemized invoices with automated tax and total calculations.</li>
+    <li>💳 <strong>Payment Tracking:</strong> Monitor paid, pending, and overdue billing statuses in real time.</li>
+    <li>📊 <strong>Revenue Dashboard:</strong> Visual summary cards and billing tables for operational oversight.</li>
+  </ul>
+`,
+        role: `
+  <strong>Full Stack Developer Intern (Techno Vanam)</strong><br/>
+  Developed frontend interfaces and backend billing workflows:<br/>
+  <ul>
+    <li>💻 Built responsive billing dashboards and invoice forms using React.js and Next.js.</li>
+    <li>⚙️ Implemented REST APIs with Node.js, Express.js, and NestJS for billing operations.</li>
+    <li>💾 Managed persistent invoice and payment records using MongoDB and Supabase.</li>
+  </ul>
+`,
+        techStack: [
+            'React.js',
+            'Next.js',
+            'Node.js',
+            'Express.js',
+            'NestJS',
+            'MongoDB',
+            'REST APIs',
+        ],
+        thumbnail: '/projects/thumbnail/billing-system.jpg',
+        longThumbnail: '/projects/long/billing-system.jpg',
+        images: ['/projects/images/billing-system.jpg'],
+    },
+    {
+        title: 'Amman Communication System',
+        slug: 'amman-communication-system',
+        liveUrl: 'https://github.com/suhail100506',
+        year: 2026,
+        description: `
+  <strong>Problem:</strong> Teams and organizations require structured, reliable communication workflows to coordinate announcements, status updates, and operational notifications.<br/><br/>
+
+  <strong>Solution:</strong> Developed the Amman Communication System at Techno Vanam to centralize team messaging channels, automated workflow notifications, and communication status tracking.<br/><br/>
+
+  <strong>Key Features:</strong><br/>
+  <ul>
+    <li>💬 <strong>Structured Messaging Channels:</strong> Organized team communication feeds and member status visibility.</li>
+    <li>🔔 <strong>Workflow Notifications:</strong> Automated alerts and delivery tracking across communication workflows.</li>
+    <li>📈 <strong>Activity & Status Tracking:</strong> Real-time monitoring of communication metrics and message throughput.</li>
+  </ul>
+`,
+        role: `
+  <strong>Full Stack Developer Intern (Techno Vanam)</strong><br/>
+  Engineered full-stack communication workflows and APIs:<br/>
+  <ul>
+    <li>💻 Built interactive communication views in React.js and Next.js.</li>
+    <li>⚙️ Designed backend services and REST APIs using Node.js, Express.js, and NestJS.</li>
+    <li>💾 Integrated Supabase and MongoDB for real-time updates and message storage.</li>
+  </ul>
+`,
+        techStack: [
+            'React.js',
+            'Next.js',
+            'Node.js',
+            'NestJS',
+            'Supabase',
+            'MongoDB',
+            'REST APIs',
+        ],
+        thumbnail: '/projects/thumbnail/amman-comm.jpg',
+        longThumbnail: '/projects/long/amman-comm.jpg',
+        images: ['/projects/images/amman-comm.jpg'],
+    },
+    {
+        title: 'Athletics Management App',
+        slug: 'athletics-management-app',
+        liveUrl: 'https://github.com/suhail100506',
+        year: 2026,
+        description: `
+  <strong>Problem:</strong> Managing athletic events, participant registrations, schedules, and performance leaderboards manually creates bottlenecks for organizers and coaches.<br/><br/>
+
+  <strong>Solution:</strong> Developed the Athletics Management App at Techno Vanam, providing web and mobile interfaces for athlete profiles, event scheduling, race/match leaderboards, and performance tracking.<br/><br/>
+
+  <strong>Key Features:</strong><br/>
+  <ul>
+    <li>🏃 <strong>Athlete Profiles & Rosters:</strong> Centralized management of athlete records, categories, and participation history.</li>
+    <li>📅 <strong>Event Scheduling:</strong> Organize heats, matches, and event timelines cleanly.</li>
+    <li>🏆 <strong>Leaderboards & Metrics:</strong> Track race results, rankings, and performance analytics.</li>
+  </ul>
+`,
+        role: `
+  <strong>Full Stack Developer Intern (Techno Vanam)</strong><br/>
+  Built web and mobile workflows for athletics management:<br/>
+  <ul>
+    <li>💻 Developed responsive management views with React.js/Next.js and mobile support via Android Studio.</li>
+    <li>⚙️ Built REST APIs with Node.js, Express.js, and NestJS for event and athlete operations.</li>
+    <li>💾 Modeled event schedules, rosters, and leaderboard data in MongoDB and Supabase.</li>
+  </ul>
+`,
+        techStack: [
+            'React.js',
+            'Next.js',
+            'Node.js',
+            'Express.js',
+            'MongoDB',
+            'Supabase',
+            'Android Studio',
+        ],
+        thumbnail: '/projects/thumbnail/athletics-app.jpg',
+        longThumbnail: '/projects/long/athletics-app.jpg',
+        images: ['/projects/images/athletics-app.jpg'],
     },
     {
         title: 'CREDENT Mobile App',
@@ -391,10 +509,54 @@ export const PROJECTS: IProject[] = [
     },
 ];
 
-export const MY_EXPERIENCE = [
+export const MY_EXPERIENCE: IExperience[] = [
     {
-        title: 'Full Stack Development Intern',
-        company: 'C-DOT',
-        duration: 'May 2026 – Present',
+        title: 'Full Stack Developer Intern',
+        company: 'Techno Vanam, Coimbatore',
+        duration: 'Aug 2026 – Oct 2026',
+        description:
+            'Developed three web applications — a Billing Management System, Amman Communication System, and Athletics Management App — supporting billing operations, communication workflows, and athletics management.',
+        techStack: [
+            'React.js',
+            'Next.js',
+            'Node.js',
+            'Express.js',
+            'NestJS',
+            'REST APIs',
+            'MongoDB',
+            'Supabase',
+            'Android Studio',
+        ],
+    },
+    {
+        title: 'Full Stack Developer Intern',
+        company: 'Centre for Development of Telematics (C-DOT), Bengaluru',
+        duration: 'May 2026 – Jun 2026',
+        description:
+            'Built and delivered three full-stack web applications — a satellite tracking dashboard, an offline AI translator, and a training record management system — using React.js, Node.js, Express.js, MongoDB, and Python/Flask.',
+        techStack: [
+            'React.js',
+            'Node.js',
+            'Express.js',
+            'MongoDB',
+            'Python',
+            'Flask',
+            'JavaScript',
+            'REST APIs',
+            'Hugging Face',
+        ],
+    },
+];
+
+export const MY_CERTIFICATIONS: ICertification[] = [
+    {
+        title: 'Fundamentals of Deep Learning Certificate',
+        issuer: 'NVIDIA DLI',
+        year: 2026,
+    },
+    {
+        title: 'Rapid Application Development with Large Language Models',
+        issuer: 'NVIDIA DLI',
+        year: 2026,
     },
 ];

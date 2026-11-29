@@ -28,3 +28,18 @@ export interface IProject {
     liveUrl?: string;
     sourceCode?: string;
 }
+
+export interface IExperience {
+    title: string;
+    company: string;
+    duration: string;
+    description?: string;
+    techStack?: string[];
+}
+
+export interface ICertification {
+    title: string;
+    issuer: string;
+    year: number;
+    link?: string;
+}
